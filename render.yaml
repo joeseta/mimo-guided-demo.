@@ -1,0 +1,6 @@
+services:
+  - type: web
+    runtime: static
+    name: mimo-guided-demo
+    buildCommand: echo 'MIMO demo ready'
+    staticPublishPath: ./public
